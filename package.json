@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "cd quickboo && PORT=5000 BASE_PATH=/ pnpm run build",
+    "build": "cd quickboo && pnpm install && PORT=5000 BASE_PATH=/ pnpm run build",
     "start": "cd quickboo && PORT=5000 NODE_ENV=production node artifacts/api-server/dist/index.mjs"
   }
 }
